@@ -1,0 +1,128 @@
+[
+ {
+  "state": "The family has a bunch of food likes and dislikes. Most like chicken, peppers, onions. One dislikes peppers.",
+  "questions": {
+   "should_i_make_fajitas": {
+    "type": "noul",
+    "instructions": "Should I make fajitas?"
+   },
+   "arrangement": {
+    "type": "choice",
+    "instructions": "How should I present dinner?",
+    "criteria": [
+     "premix the ingredients",
+     "have them separate",
+     "have each person cook their own"
+    ]
+   }
+  }
+ },
+ {
+  "state": "The customer asks for a refund of a duplicate payment.",
+  "questions": {
+   "refund": {
+    "type": "noul",
+    "instructions": "Does the customer request a refund?"
+   }
+  }
+ },
+ {
+  "state": "I am very hungry and there is a ripe apple in front of me.",
+  "questions": {
+   "action": {
+    "type": "choice",
+    "instructions": "What should I do next?",
+    "criteria": {
+     "eat": "eat the food",
+     "sleep": null,
+     "walk": "move away",
+     "push": ""
+    }
+   },
+   "urgency": {
+    "type": "score",
+    "instructions": "How urgent is eating?",
+    "criteria": [
+     "not urgent",
+     "somewhat urgent",
+     "very urgent"
+    ]
+   },
+   "danger": {
+    "type": "noul",
+    "instructions": "Is there danger?",
+    "criteria": {
+     "false": "safe",
+     "true": "a threat is present"
+    }
+   }
+  }
+ },
+ {
+  "state": {
+   "energy": 0.2,
+   "nearby": [
+    "apple",
+    "rock"
+   ],
+   "mood": "tired"
+  },
+  "questions": {
+   "rest": {
+    "type": "noul",
+    "instructions": "Should the creature rest?"
+   },
+   "rate": {
+    "type": "score",
+    "instructions": {
+     "task": "rate the energy level"
+    },
+    "criteria": [
+     {
+      "desc": "empty"
+     },
+     {
+      "desc": "half"
+     },
+     3
+    ]
+   }
+  }
+ },
+ {
+  "state": "The mossback wakes at the edge of the hollow. The air is cold and the light is fading. Earlier it ate two berries and drank from the stream, but that was a long time ago. A larger creature has been seen near the rocks to the north, and it growled twice. To the south there is a patch of soft moss where the mossback usually sleeps. Its friend, a smaller mossback, is calling from the east near a fallen log covered in mushrooms. Some of those mushrooms made it sick last week. The stream to the west is rising after the rain. The mossback's legs ache from walking all day, and its stomach is rumbling loudly.",
+  "questions": {
+   "direction": {
+    "type": "choice",
+    "instructions": "Which way should the mossback go?",
+    "criteria": {
+     "north": "toward the rocks",
+     "south": "to the moss bed",
+     "east": "to the friend",
+     "west": "to the stream"
+    }
+   },
+   "hunger": {
+    "type": "score",
+    "instructions": "How hungry is the mossback?",
+    "criteria": [
+     "not hungry",
+     "a little hungry",
+     "hungry",
+     "starving"
+    ]
+   },
+   "danger": {
+    "type": "noul",
+    "instructions": "Is the mossback in danger?"
+   },
+   "only": {
+    "type": "choice",
+    "instructions": "Pick the only option.",
+    "criteria": [
+     "wait"
+    ]
+   }
+  }
+ }
+]

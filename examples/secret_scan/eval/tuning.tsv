@@ -1,0 +1,36 @@
+1	export AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+1	DATABASE_URL=postgres://admin:S3cretPass!@db.internal:5432/prod
+1	api_key = "sk_live_51HxQ2bLkd8f7a9c0e1f2g3h4i5j6k7l8"
+1	-----BEGIN RSA PRIVATE KEY-----
+1	The admin password is hunter2, so don't lose it.
+1	password = "correct-horse-battery-staple"
+1	ghp_8aKd93LmQx7Zr2Tn5Wv1Yb4Cs6Df0Gh2Jk9
+1	mysql -u root -pPa55w0rd! appdb
+1	Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjM0In0.abc123
+1	curl -H "X-Api-Key: 9f8e7d6c5b4a39281706f5e4d3c2b1a0" https://api.example.com
+1	xoxb-2048-1024-Zq8Lp3RtYv6WnM2Kd9Hs
+1	AKIAIOSFODNN7EXAMPLE
+1	SLACK_WEBHOOK=https://hooks.slack.com/services/T000/B000/XXXXXXXXXXXXXXXXXXXXXXXX
+1	git clone https://deploy:glpat-x7Yz9AbCdEf12345@gitlab.com/team/app.git
+1	smtp_pass: Tr0ub4dor&3
+1	sshpass -p 'letmein2024' ssh admin@10.0.0.5
+0	token = ENV["GITHUB_TOKEN"]
+0	Passwords must be at least 12 characters long.
+0	Ask the admin for the API key; it is stored in the vault.
+0	def login(user, password)
+0	The key is in 1Password under "Staging".
+0	const apiUrl = "https://api.example.com/v1";
+0	The service listens on port 8080 and logs to /var/log/app.log.
+0	We use PostgreSQL 16 for the main database.
+0	The README explains how to run the tests.
+0	This project builds with spin build.
+0	The default port is 8080.
+0	api_key = os.getenv("STRIPE_KEY")
+0	password: ${DB_PASSWORD}
+0	Set GITHUB_TOKEN in your shell before running the deploy script.
+0	commit 3f9a2c7e1b8d4f6a0c5e9b2d7f1a3c8e6b4d0f2a
+0	sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+0	uuid = "550e8400-e29b-41d4-a716-446655440000"
+0	Rotate the AWS keys every 90 days.
+0	The secret is stored in AWS Secrets Manager as prod/db.
+0	mysql -u root -p appdb

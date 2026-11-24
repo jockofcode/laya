@@ -1,0 +1,115 @@
+"0,0 1,0 2,0 3,0 4,0 4,1 3,1 2,1 1,1 1,2 2,2 3,2 4,2 4,3 3,3 2,3 1,3 0,3 0,2 0,1"
+0 true 379 UP:true:false:361:false:would skip the food on the safe route DOWN:true:true:23:false:legal LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+37 true 379 UP:true:false:367:false:would skip the food on the safe route DOWN:true:false:29:false:would skip the food on the safe route LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+74 true 378 UP:true:false:343:false:would skip the food on the safe route DOWN:false:false:0:false:wall LEFT:true:true:1:false:legal RIGHT:false:false:383:false:reverse
+111 true 377 UP:false:false:369:false:reverse DOWN:true:true:31:false:legal LEFT:true:true:1:false:legal RIGHT:true:false:383:false:would cross the tail
+148 true 375 UP:true:true:1:false:legal DOWN:false:false:383:false:reverse LEFT:false:false:0:false:wall RIGHT:true:false:289:false:would skip the food on the safe route
+185 true 374 UP:false:false:381:false:body DOWN:true:false:43:false:would skip the food on the safe route LEFT:true:true:1:false:legal RIGHT:false:false:383:false:reverse
+222 true 373 UP:true:false:369:false:would cross the tail DOWN:true:false:31:false:would skip the food on the safe route LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+259 true 371 UP:true:false:379:false:would cross the tail DOWN:true:false:41:false:would skip the food on the safe route LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+296 true 369 UP:true:true:1:false:legal DOWN:false:false:383:false:reverse LEFT:false:false:0:false:wall RIGHT:true:false:241:false:would skip the food on the safe route
+333 true 368 UP:false:false:373:false:reverse DOWN:true:true:35:false:legal LEFT:true:true:1:false:legal RIGHT:true:false:383:false:would cross the tail
+370 true 367 UP:true:false:365:false:would cross the tail DOWN:true:false:27:false:would skip the food on the safe route LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+407 true 366 UP:true:true:1:false:legal DOWN:false:false:383:false:reverse LEFT:false:false:0:false:wall RIGHT:true:false:335:false:would skip the food on the safe route
+444 true 364 UP:false:false:349:false:reverse DOWN:true:true:11:false:legal LEFT:true:false:383:false:would cross the tail RIGHT:true:true:1:false:legal
+481 true 363 UP:true:false:379:false:would cross the tail DOWN:true:false:41:false:would skip the food on the safe route LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+518 true 362 UP:false:false:0:false:wall DOWN:true:false:35:false:would skip the food on the safe route LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+555 true 360 UP:true:true:1:false:legal DOWN:false:false:383:false:reverse LEFT:false:false:0:false:wall RIGHT:true:false:287:false:would cross the tail
+592 true 358 UP:false:false:371:false:reverse DOWN:true:true:33:false:legal LEFT:true:true:1:false:legal RIGHT:true:false:383:false:would cross the tail
+629 true 341 UP:true:false:367:false:would cross the tail DOWN:true:true:29:false:legal LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+666 true 357 UP:false:false:0:false:wall DOWN:true:false:23:false:would skip the food on the safe route LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+703 true 355 UP:true:true:1:false:legal DOWN:false:false:0:false:wall LEFT:false:false:0:false:wall RIGHT:false:false:383:false:reverse
+740 true 353 UP:false:false:361:false:reverse DOWN:true:false:23:false:would skip the food on the safe route LEFT:true:false:383:false:would cross the tail RIGHT:true:true:1:false:legal
+777 true 350 UP:false:false:341:false:reverse DOWN:true:true:3:false:legal LEFT:true:true:1:false:legal RIGHT:true:false:383:false:would cross the tail
+814 true 350 UP:true:true:1:false:legal DOWN:false:false:383:false:reverse LEFT:false:false:0:false:wall RIGHT:true:false:193:false:would skip the food on the safe route
+851 true 349 UP:false:false:369:false:reverse DOWN:true:false:31:false:would skip the food on the safe route LEFT:true:true:1:false:legal RIGHT:true:false:383:false:would cross the tail
+888 true 347 UP:true:false:377:false:would cross the tail DOWN:true:true:39:true:legal LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+925 true 346 UP:true:true:1:false:legal DOWN:false:false:383:false:reverse LEFT:false:false:0:false:wall RIGHT:true:false:143:false:would skip the food on the safe route
+962 true 345 UP:true:false:371:false:would cross the tail DOWN:true:false:33:false:would skip the food on the safe route LEFT:true:true:1:false:legal RIGHT:false:false:383:false:reverse
+999 true 344 UP:true:true:1:false:legal DOWN:false:false:383:false:reverse LEFT:false:false:0:false:wall RIGHT:true:false:143:false:would cross the tail
+1036 true 343 UP:true:false:361:false:would cross the tail DOWN:true:false:23:false:would skip the food on the safe route LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+1073 true 342 UP:true:false:379:false:would cross the tail DOWN:true:false:41:false:would skip the food on the safe route LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+1110 true 339 UP:false:false:365:false:reverse DOWN:true:true:27:false:legal LEFT:true:false:383:false:would cross the tail RIGHT:true:true:1:false:legal
+1147 true 338 UP:false:false:345:false:reverse DOWN:true:true:7:false:legal LEFT:true:true:1:false:legal RIGHT:true:false:383:false:would cross the tail
+1184 false 117 UP:true:false:359:false:would cross the tail DOWN:false:false:0:false:wall LEFT:true:true:1:false:legal RIGHT:false:false:383:false:reverse
+1221 true 337 UP:true:false:359:false:would cross the tail DOWN:true:false:21:false:would skip the food on the safe route LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+1258 true 335 UP:true:true:1:false:legal DOWN:false:false:383:false:reverse LEFT:false:false:0:false:wall RIGHT:true:false:337:false:would cross the tail
+1295 true 334 UP:true:false:363:false:would cross the tail DOWN:true:false:25:false:would skip the food on the safe route LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+1332 true 333 UP:true:true:1:false:legal DOWN:false:false:383:false:reverse LEFT:false:false:0:false:wall RIGHT:true:false:241:false:would cross the tail
+1369 false 88 UP:false:false:361:false:body DOWN:false:false:0:false:wall LEFT:true:true:1:false:legal RIGHT:false:false:383:false:reverse
+1406 true 331 UP:false:false:373:false:reverse DOWN:true:true:35:false:legal LEFT:true:false:383:false:would cross the tail RIGHT:true:true:1:false:legal
+1443 false 64 UP:true:true:1:false:legal DOWN:false:false:383:false:reverse LEFT:false:false:0:false:wall RIGHT:true:false:239:false:would cross the tail
+1480 true 261 UP:false:false:363:false:reverse DOWN:false:false:0:false:wall LEFT:true:true:1:false:legal RIGHT:true:false:383:false:would cross the tail
+1517 true 328 UP:true:false:371:false:would cross the tail DOWN:true:false:33:false:would skip the food on the safe route LEFT:false:false:383:false:reverse RIGHT:true:true:1:false:legal
+1554 false 186 UP:true:false:355:false:would cross the tail DOWN:false:false:0:false:wall LEFT:true:true:1:false:legal RIGHT:false:false:383:false:reverse
+1591 true 325 UP:false:false:357:false:reverse DOWN:true:true:19:false:legal LEFT:true:true:1:false:legal RIGHT:true:false:383:false:would cross the tail
+1628 false 146 UP:true:true:1:false:legal DOWN:false:false:383:false:reverse LEFT:false:false:0:false:wall RIGHT:true:false:337:false:would cross the tail
+1665 true 323 UP:false:false:355:false:reverse DOWN:true:true:17:false:legal LEFT:true:false:383:false:would cross the tail RIGHT:true:true:1:false:legal
+1702 true 184 UP:true:true:1:false:legal DOWN:false:false:383:false:reverse LEFT:false:false:0:false:wall RIGHT:true:false:97:false:would cross the tail
+1739 true 321 UP:false:false:383:false:reverse DOWN:true:true:45:false:legal LEFT:false:false:287:false:body RIGHT:true:true:1:false:legal
+1776 false 22 UP:false:false:339:false:body DOWN:false:false:0:false:wall LEFT:true:true:1:false:legal RIGHT:false:false:383:false:reverse
+1813 true 319 UP:false:false:379:false:reverse DOWN:true:true:41:true:legal LEFT:true:false:383:false:would cross the tail RIGHT:true:true:1:false:legal
+1850 false 57 UP:true:false:343:false:would cross the tail DOWN:false:false:0:false:wall LEFT:true:true:1:false:legal RIGHT:false:false:383:false:reverse
+1887 true 317 UP:true:false:367:false:would cross the tail DOWN:true:false:29:false:would skip the food on the safe route LEFT:false:false:383:false:reverse RIGHT:true:true:1:true:legal
+1924 false 62 UP:true:true:1:false:legal DOWN:false:false:383:false:reverse LEFT:false:false:0:false:wall RIGHT:true:false:337:false:would cross the tail
+1961 true 315 UP:false:false:355:false:reverse DOWN:true:true:17:false:legal LEFT:true:false:383:false:would cross the tail RIGHT:true:true:1:false:legal
+1998 false 107 UP:true:true:1:false:legal DOWN:false:false:383:false:reverse LEFT:false:false:0:false:wall RIGHT:true:false:289:false:would cross the tail
+{"width": 24, "height": 16, "seed": 7, "body": [[0, 10], [0, 11], [0, 12], [0, 13], [0, 14], [0, 15], [1, 15], [2, 15], [3, 15], [4, 15], [5, 15], [6, 15], [7, 15], [8, 15], [9, 15], [10, 15], [11, 15], [12, 15], [13, 15], [13, 14], [13, 13], [14, 13], [15, 13], [16, 13], [17, 13], [18, 13], [19, 13], [19, 12], [18, 12], [17, 12], [16, 12], [15, 12], [14, 12], [14, 11], [15, 11], [16, 11], [16, 10], [15, 10], [15, 9], [15, 8], [15, 7], [15, 6], [14, 6], [13, 6], [12, 6], [11, 6], [10, 6], [9, 6], [8, 6], [7, 6], [6, 6], [5, 6], [4, 6], [3, 6], [2, 6], [1, 6], [1, 5], [1, 4], [1, 3], [1, 2], [1, 1], [1, 0], [0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [0, 7], [0, 8], [0, 9]], "food": [18, 11], "score": 66, "length": 72, "ticks": 2000, "alive": true, "won": false, "death_reason": null}
+0 true 45 UP:true:false:41:false:would skip the food on the safe route DOWN:true:true:7:false:legal LEFT:true:true:1:false:legal RIGHT:false:false:47:false:reverse
+37 true 41 UP:false:false:47:false:reverse DOWN:true:false:13:false:would skip the food on the safe route LEFT:true:true:1:false:legal RIGHT:false:false:0:false:wall
+74 true 36 UP:false:false:39:false:reverse DOWN:true:true:5:false:legal LEFT:true:false:47:false:would cross the tail RIGHT:true:true:1:false:legal
+111 true 33 UP:false:false:39:false:reverse DOWN:true:true:5:false:legal LEFT:true:true:1:false:legal RIGHT:true:false:47:false:would cross the tail
+148 true 31 UP:true:false:39:false:would cross the tail DOWN:true:false:5:false:would skip the food on the safe route LEFT:false:false:47:false:reverse RIGHT:true:true:1:false:legal
+185 true 11 UP:false:false:43:false:body DOWN:false:false:0:false:wall LEFT:true:true:1:false:legal RIGHT:false:false:47:false:reverse
+222 true 26 UP:false:false:0:false:wall DOWN:true:true:9:true:legal LEFT:false:false:47:false:reverse RIGHT:true:true:1:false:legal
+259 true 22 UP:false:false:45:false:reverse DOWN:true:true:11:false:legal LEFT:true:false:47:false:would cross the tail RIGHT:true:true:1:false:legal
+296 true 16 UP:false:false:47:false:reverse DOWN:false:false:13:false:body LEFT:false:false:15:false:body RIGHT:true:true:1:false:legal
+333 false 1 UP:false:false:41:false:body DOWN:false:false:7:false:body LEFT:false:false:47:false:reverse RIGHT:true:true:1:false:legal
+370 false 1 UP:false:false:39:false:body DOWN:false:false:5:false:body LEFT:false:false:47:false:reverse RIGHT:true:true:1:false:legal
+407 true 9 UP:false:false:47:false:reverse DOWN:false:false:13:false:body LEFT:true:true:1:false:legal RIGHT:false:false:0:false:wall
+444 false 2 UP:false:false:37:false:body DOWN:false:false:3:false:body LEFT:true:true:1:false:legal RIGHT:false:false:47:false:reverse
+{"width": 8, "height": 6, "seed": 3, "body": [[4, 5], [5, 5], [6, 5], [7, 5], [7, 4], [6, 4], [5, 4], [4, 4], [3, 4], [2, 4], [1, 4], [1, 3], [2, 3], [3, 3], [4, 3], [5, 3], [6, 3], [7, 3], [7, 2], [6, 2], [5, 2], [4, 2], [3, 2], [2, 2], [1, 2], [1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [7, 0], [6, 0], [5, 0], [4, 0], [3, 0], [2, 0], [1, 0], [0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [1, 5], [2, 5], [3, 5]], "food": null, "score": 44, "length": 48, "ticks": 470, "alive": true, "won": true, "death_reason": null}
+0 true 28 UP:true:true:1:false:legal DOWN:false:false:29:false:reverse LEFT:true:false:25:false:would skip the food on the safe route RIGHT:true:false:3:false:would skip the food on the safe route
+37 true 19 UP:true:false:29:false:would cross the tail DOWN:true:true:1:false:legal LEFT:false:false:27:false:reverse RIGHT:true:true:5:true:legal
+74 true 14 UP:true:true:1:false:legal DOWN:false:false:29:false:reverse LEFT:true:false:25:false:would cross the tail RIGHT:false:false:0:false:wall
+111 true 11 UP:false:false:29:false:reverse DOWN:true:true:1:false:legal LEFT:false:false:27:false:body RIGHT:true:true:5:false:legal
+148 false 2 UP:false:false:0:false:wall DOWN:false:false:9:false:body LEFT:true:true:1:false:legal RIGHT:false:false:29:false:reverse
+185 false 2 UP:false:false:29:false:reverse DOWN:true:true:1:false:legal LEFT:false:false:27:false:body RIGHT:false:false:5:false:body
+{"width": 6, "height": 5, "seed": 11, "body": [[4, 3], [4, 2], [4, 1], [3, 1], [3, 2], [3, 3], [3, 4], [2, 4], [2, 3], [2, 2], [2, 1], [1, 1], [1, 2], [1, 3], [1, 4], [0, 4], [0, 3], [0, 2], [0, 1], [0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [5, 1], [5, 2], [5, 3], [5, 4], [4, 4]], "food": null, "score": 27, "length": 30, "ticks": 194, "alive": true, "won": true, "death_reason": null}
+{"width": 6, "height": 4, "seed": 1, "body": [[4, 2], [3, 2]], "food": [4, 0], "score": 0, "length": 2, "ticks": 1, "alive": true, "won": false, "death_reason": null}
+{"width": 6, "height": 4, "seed": 1, "body": [[4, 2], [3, 2]], "food": [4, 0], "score": 0, "length": 2, "ticks": 2, "alive": false, "won": false, "death_reason": "reverse"}
+
+   LAYA  /  LOCAL INTELLIGENCE                                                                   LIVE
+   ──────────────────────────────────────────────────────────────────────────────────────────────────
+
+   S N A K E                      ROUND 02                Laya Spinel
+                                                          M4 · Local
+   ┌────────────────────────────────────────────────┐
+   │· · · · · · · · · · · · · · · · · · · · · · · · │     NEXT MOVE      MODEL PROBABILITIES
+   │· · · · · · · · · · · · · · · · · · · · · · · · │
+   │· · · · · · · · · · · · · · · · · · · · · · · · │       UP     ██░░░░░░░░░░░░░░░░  0.12
+   │· · · · · · · · · · · · · · · · · · · · · · · · │     › DOWN   █████████░░░░░░░░░  0.50
+   │· · · · · · · · · · · · · · · · · · · · · · · · │       LEFT   ████░░░░░░░░░░░░░░  0.25
+   │· · · · · · · · · · · · · · · · · · · · · · · · │       RIGHT  ██░░░░░░░░░░░░░░░░  0.12
+   │· · · · · · · · · · · · · · · · · · · · · · · · │
+   │· · · · · · · · · · · · · · · · · · · · ● · · · │     EXECUTING   LEFT    SHIELD
+   │· · · · · · · · · · · · ██· · · · · · · · · · · │
+   │· · · · · · · · · · · · ██· · · · · · · · · · · │     DEAD-END RISK
+   │· · · · · · · · · · · · ██· · · · · · · · · · · │     ━━━━━━━━━━━━━━━━━━━━━━━━     0.38
+   │· · · · · · · · · · · · ██· · · · · · · · · · · │
+   │· · · · · · · · · · · · ██· · · · · · · · · · · │     FOOD REACHABLE
+   │· · · · · · · · · · · · ██· · · · · · · · · · · │     ━━━━━━━━━━━━━━━━━━━━━━━━     0.88
+   │· · · · · · · · · · · · · · · · · · · · · · · · │
+   │· · · · · · · · · · · · · · · · · · · · · · · · │     INFERENCE           9.2 ms
+   └────────────────────────────────────────────────┘     DECISIONS          11.8 /s
+                                                          OUTPUT TOKENS     0
+   SCORE             LENGTH            BEST               NETWORK           OFFLINE
+   █▀█ █▀█ █▀█       █▀█ █▀█ █▀▀       █▀█ ▄█  ▀▀█        ENGINE            CPU+ANE · FP16
+   █ █ █ █ █ █       █ █ █ █ █▀█       █ █  █  █▀▀
+   ▀▀▀ ▀▀▀ ▀▀▀       ▀▀▀ ▀▀▀ ▀▀▀       ▀▀▀ ▀▀▀ ▀▀▀        Laya + cycle safety
+                                                          Shield interventions  0003
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   1.6%
+
+   ──────────────────────────────────────────────────────────────────────────────────────────────────
+   SPACE pause   ↑/↓ speed   R reset   Q quit             ESTIMATES BY LAYA            01:15
+

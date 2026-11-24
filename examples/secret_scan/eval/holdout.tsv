@@ -1,0 +1,36 @@
+1	  password: Winter2025!Prod
+1	{"client_secret": "Qm9vbXNoYWthbGFrYTEyMzQ1Njc4OTA"}
+1	STRIPE_SECRET_KEY=sk_test_4eC39HqLyjWDarjtT1zdp7dc
+1	const firebaseKey = "AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY";
+1	db, _ := sql.Open("postgres", "user=app password=Gr33nT3a! dbname=orders")
+1	//registry.npmjs.org/:_authToken=npm_K9xLm2PqR7sT4vW8yZ1aB3cD5eF6gH0jI
+1	docker login -u ci-bot -p 7fG2kL9mQ4wE8rT1 registry.example.com
+1	TWILIO_AUTH_TOKEN = 'a1b2c3d4e5f60718293a4b5c6d7e8f90'
+1	Basic YWRtaW46c3VwZXJzZWNyZXQ=
+1	"private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASC"
+1	The wifi password for the office is BlueOtter42.
+1	redis://:hG7sK2pL9qW4@cache.internal:6379/0
+1	os.environ["OPENAI_API_KEY"] = "sk-proj-Ab12Cd34Ef56Gh78Ij90Kl12Mn34"
+1	jwt_signing_secret: "f8Kq2!zR7#mW4@pL"
+1	aws_secret_access_key = Hx7Pq2Lm9Rt4Wv8Yz1Ab3Cd5Ef6Gh0JkLmNoPqRs
+1	heroku config:set SESSION_SECRET=Zx81Kq44Lm09Rt27
+0	  password: ${{ secrets.DB_PASSWORD }}
+0	{"client_secret": "<your-client-secret>"}
+0	STRIPE_SECRET_KEY=sk_test_xxxxxxxxxxxxxxxxxxxxxxxx
+0	const firebaseKey = process.env.FIREBASE_KEY;
+0	db, _ := sql.Open("postgres", os.Getenv("DATABASE_URL"))
+0	Replace YOUR_API_KEY with the key from your dashboard.
+0	ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGQ2vJ0a7mJ8x4Yc9Hb2Kp6Lr1Tz3Wn5Qs8Fd0Ge7Uv deploy@ci
+0	Fixed in 9c1e4b7a2d8f3e6c0b5a4d9e8f7c6b5a4d3e2f1c, see the changelog.
+0	request_id = "6ba7b810-9dad-11d1-80b4-00c04fd430c8"
+0	md5sum: d41d8cd98f00b204e9800998ecf8427e
+0	The token expires after 15 minutes and must be refreshed.
+0	if user.password != hashed:
+0	Credentials are rotated by the platform team every quarter.
+0	image: ghcr.io/example/api:1.4.2
+0	timeout_seconds: 30
+0	Use a password manager instead of writing passwords in notes.
+0	# TODO: move the API key into the secrets vault
+0	export PATH="$HOME/.local/bin:$PATH"
+0	The access key lives in the CI settings under Variables.
+0	auth_url: https://login.example.com/oauth2/authorize

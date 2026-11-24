@@ -1,0 +1,7 @@
+/build/
+/vendor/packages/
+/tmp/
+/models/
+spin.lock
+__pycache__/
+/examples/*/build/

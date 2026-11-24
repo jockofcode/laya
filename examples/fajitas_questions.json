@@ -1,0 +1,8 @@
+{
+  "should_i_make_fajitas": {"type": "noul", "instructions": "Should I make fajitas?"},
+  "arrangement": {
+    "type": "choice",
+    "instructions": "How should I present dinner?",
+    "criteria": ["premix the ingredients", "have them separate", "have each person cook their own"]
+  }
+}

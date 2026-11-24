@@ -1,0 +1,3 @@
+# Example application: scan files for secrets with Laya.
+[dependencies]
+laya = { path = "../.." }

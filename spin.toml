@@ -1,0 +1,25 @@
+[package]
+name        = "laya"
+version     = "0.2.0"
+description = "Laya System 1 decision engine (ModernBERT typed decisions) for Spinel: Core ML, C and pure-Spinel backends"
+authors     = ["Branden Giacoletto"]
+
+# published repos are conventionally named spinel-laya
+#
+# The weights are not in the repository (644 MB, plus 240 MB for Core ML on
+# macOS); bin/fetch_model.sh downloads them into models/.
+
+# The C half: matrix/attention kernels (portable C everywhere, Apple
+# Accelerate on macOS) and the Objective-C Core ML shim (a stub elsewhere).
+# See laya/native/build.sh. Like sdl, the first build asks for consent:
+# answer `always`, or run `spin trust laya` beforehand.
+[[build]]
+workdir   = "laya/native"
+command   = "sh build.sh"
+artifacts = ["liblaya_native.a", "CoreML.tbd", "Foundation.tbd", "Accelerate.tbd", "libobjc.tbd", "laya_system.ld"]
+
+[native]
+# One line: spin's TOML reader has no array continuation. On macOS the .tbd
+# entries are the SDK's framework stubs and laya_system.ld a placeholder; on
+# Linux the reverse (build.sh).
+libs = ["${build.out}/liblaya_native.a", "${build.out}/CoreML.tbd", "${build.out}/Foundation.tbd", "${build.out}/Accelerate.tbd", "${build.out}/libobjc.tbd", "${build.out}/laya_system.ld"]
