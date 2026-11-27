@@ -201,7 +201,9 @@ current directory or beside the executable's project. Unless told otherwise the 
 the Core ML package, the worker answers from the CPU at once, compiles Core ML on a second thread
 (~23 s, first run only) and moves to the Neural Engine between questions. If Core ML was picked
 but will not open, the worker falls back to the CPU and says so in `Worker#note`.
-`LAYA_COREML_UPGRADE=0` keeps it on the CPU.
+`LAYA_COREML_UPGRADE=0` keeps it on the CPU. The worker thread runs a minor garbage collection
+(~0.5 ms) after every 20th answer, which keeps a Core ML worker near 190 MB (macOS footprint)
+instead of letting the heap swing up to ~1.1 GB between collections.
 
 ## HTTP server
 
@@ -223,6 +225,13 @@ request once it is ready. Answers carry `X-Laya-Backend` and `X-Laya-Ms` headers
 questions get a 400 with `{"error": "..."}`. A short question takes ~10 ms round trip on the
 Neural Engine. It handles one request at a time and closes each connection after answering; it
 listens on 127.0.0.1 only unless `--host` says otherwise, and has no authentication.
+
+Memory (macOS footprint, Core ML): about 190 MB once running, flat over thousands of requests.
+The server runs a full garbage collection after loading and a minor one (~0.5 ms) after every
+10th reply; without them the heap swings between ~0.5 and ~1.1 GB, because the collector waits
+for it to double past the ~500 MB the load leaves behind. A prompt too long for Core ML loads
+the CPU model's float32 weights (~500 MB more, kept for later long prompts), and a run of long
+prompts peaks at 1.1–1.6 GB.
 
 ## Fidelity and tests
 

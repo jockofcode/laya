@@ -95,6 +95,8 @@ module Laya
   end
 
   class Worker
+    GC_EVERY = 20
+
     attr_reader :dir, :backend, :status, :error, :note
 
     # `dir`: the weights (Laya.find_model); "" leaves the worker :missing.
@@ -176,6 +178,7 @@ module Laya
               end
             end
           end
+          answered = 0
           loop do
             job = jobs.pop
             break if job.id < 0
@@ -187,6 +190,12 @@ module Laya
             answer = agent.ask(job.state, job.question)
             ms = (Process.clock_gettime(Process::CLOCK_MONOTONIC) - t0) * 1000.0
             replies << WorkerReply.new(job.id, answer.probabilities, ms)
+            # Memory: the collector waits for the heap (~500 MB live, mostly
+            # the tokenizer) to about double, so each answer's garbage piles
+            # up toward ~1.1 GB. A minor collection every GC_EVERY answers,
+            # after the reply is queued, keeps it flat for ~0.5 ms each.
+            answered += 1
+            GC.start(full_mark: false) if answered % GC_EVERY == 0
           end
         rescue StandardError => e
           news << "error #{e.message}"
